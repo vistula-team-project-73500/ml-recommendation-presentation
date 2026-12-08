@@ -232,7 +232,13 @@ async function init() {
   let source = 'built-in sample data';
   try {
     const data = await loadFromSupabase();
-    MOVIES = data.movies.map(normalizeMovie);
+    const seen = new Set();
+    MOVIES = data.movies.map(normalizeMovie).filter(m => {
+      const key = m.title.toLowerCase().trim();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
     RATINGS = data.ratings.map(r => ({ user_id: Number(r.user_id), movie_id: Number(r.movie_id), rating: Number(r.rating) }));
     source = 'Supabase';
   } catch (e) {
