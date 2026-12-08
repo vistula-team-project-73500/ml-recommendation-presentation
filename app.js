@@ -155,18 +155,28 @@ async function loadFromSupabase() {
 
 function renderCards(list, elId) {
   const el = document.getElementById(elId);
-  el.innerHTML = list.map(item => `
-    <article class="movie-card">
-      <img class="poster" src="${item.poster_url || ''}" alt="${item.title} poster" loading="lazy" onerror="this.style.display='none'">
-      <div class="movie-body">
-        <h4 class="movie-title">${item.title}</h4>
-        <div class="movie-genres">${(item.genres || []).join(', ')}</div>
-        <div class="movie-meta">
-          <span class="score">Score: ${item.score}/10</span>
-          <span class="reason">${item.reason}</span>
+  el.innerHTML = list.map(item => {
+    const poster = item.poster_url || '';
+    const initials = (item.title.match(/\b\w/g) || []).join('').slice(0, 2).toUpperCase();
+    const hue = (item.id * 37) % 360;
+    return `
+      <article class="movie-card">
+        <div class="poster-wrap">
+          <img class="poster" src="${poster}" alt="${item.title} poster" loading="lazy" onerror="this.style.display='none'; document.getElementById('ph-${item.id}').style.display='flex';">
+          <div class="poster-placeholder" id="ph-${item.id}" style="background: linear-gradient(135deg, hsl(${hue}, 60%, 25%), hsl(${hue}, 60%, 40%)); display:none;">
+            <span class="placeholder-initials">${initials}</span>
+          </div>
         </div>
-      </div>
-    </article>`).join('');
+        <div class="movie-body">
+          <h4 class="movie-title">${item.title}</h4>
+          <div class="movie-genres">${(item.genres || []).join(', ')}</div>
+          <div class="movie-meta">
+            <span class="score">Score: ${item.score}/10</span>
+            <span class="reason">${item.reason}</span>
+          </div>
+        </div>
+      </article>`;
+  }).join('');
 }
 
 function updateFeatured() {
