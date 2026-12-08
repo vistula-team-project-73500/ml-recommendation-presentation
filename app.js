@@ -78,10 +78,10 @@ function cosine(a, b) {
   return dot / (Math.sqrt(na) * Math.sqrt(nb));
 }
 
-function scoreTenFromSimilarity(sim) { return Math.round(Math.max(1, Math.min(10, sim * 10)) * 10) / 10; }
+function scoreTenFromSimilarity(sim) { if (sim <= 0) return 0; return Math.round(Math.max(1, Math.min(10, sim * 10)) * 10) / 10; }
 function scoreTenFromRating(r) { return Math.round(Math.max(1, Math.min(10, (r / 5) * 10)) * 10) / 10; }
 
-function recommendContentBased(movieId, topN = 5, minScore = 1) {
+function recommendContentBased(movieId, topN = 5, minScore = 4) {
   const target = MOVIES.find(m => m.id === Number(movieId));
   if (!target) return [];
   const targetVec = Object.fromEntries(target.genres.map(g => [g, 1]));
