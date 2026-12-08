@@ -30,12 +30,37 @@ const FALLBACK_RATINGS = [
 let MOVIES = [];
 let RATINGS = [];
 
+const POSTER_BY_TITLE = {
+  'The Matrix': 'images/the-matrix.jpg',
+  'John Wick': 'images/john-wick.jpg',
+  'Inception': 'images/inception.jpg',
+  'The Notebook': 'images/the-notebook.jpg',
+  'Pride and Prejudice': 'images/pride-and-prejudice.jpg',
+  'Interstellar': 'images/interstellar.jpg',
+  'The Dark Knight': 'images/the-dark-knight.jpg',
+  'Toy Story': 'images/toy-story.jpg',
+  'Finding Nemo': 'images/finding-nemo.jpg',
+  'The Hangover': 'images/the-hangover.jpg',
+  'Avengers': 'images/avengers.jpg',
+  'Titanic': 'images/titanic.jpg',
+  'Shutter Island': 'images/shutter-island.jpg',
+  'The Godfather': 'images/the-godfather.jpg',
+  'Inside Out': 'images/inside-out.jpg'
+};
+
+function resolvePoster(title, posterUrl) {
+  const local = POSTER_BY_TITLE[title];
+  if (local) return local;
+  // If it's a blocked TMDB URL and we don't have a local match, keep it but it may not load
+  return posterUrl || '';
+}
+
 function normalizeMovie(m) {
   return {
     id: Number(m.id ?? m.movie_id),
     title: m.title,
     genres: typeof m.genres === 'string' ? m.genres.split('|').filter(Boolean) : (m.genres || []),
-    poster_url: m.poster_url || ''
+    poster_url: resolvePoster(m.title, m.poster_url || '')
   };
 }
 
@@ -183,11 +208,14 @@ function updateFeatured() {
   const movieId = Number(document.getElementById('movieSelect').value);
   const movie = MOVIES.find(m => m.id === movieId) || MOVIES[0];
   if (!movie) return;
-  document.getElementById('featuredPoster').src = movie.poster_url || '';
-  document.getElementById('featuredPoster').alt = movie.title + ' poster';
+  const poster = document.getElementById('featuredPoster');
+  poster.onerror = () => { poster.style.display = 'none'; };
+  poster.style.display = '';
+  poster.src = movie.poster_url || '';
+  poster.alt = movie.title + ' poster';
   document.getElementById('featuredTitle').textContent = movie.title;
   document.getElementById('featuredGenres').textContent = (movie.genres || []).join(' • ');
-  document.getElementById('heroBg').style.backgroundImage = `url('${movie.poster_url || ''}')`;
+  document.getElementById('heroBg').style.backgroundImage = movie.poster_url ? `url('${movie.poster_url}')` : 'none';
 }
 
 function loadContent() {
