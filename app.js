@@ -85,8 +85,10 @@ function recommendContentBased(movieId, topN = 5, minScore = 6) {
   const target = MOVIES.find(m => m.id === Number(movieId));
   if (!target) return [];
   const targetVec = Object.fromEntries(target.genres.map(g => [g, 1]));
+  const seen = new Set([target.title.toLowerCase().trim()]);
   return MOVIES
-    .filter(m => m.id !== target.id)
+    .filter(m => m.id !== target.id && !seen.has(m.title.toLowerCase().trim()) && (seen.add(m.title.toLowerCase().trim()) || true))
+    .filter(m => m.title.toLowerCase().trim() !== target.title.toLowerCase().trim())
     .map(m => {
       const vec = Object.fromEntries(m.genres.map(g => [g, 1]));
       const score = scoreTenFromSimilarity(cosine(targetVec, vec));
@@ -110,6 +112,13 @@ function recommendCollaborative(userId, topN = 5) {
   const userRatings = buildUserRatings();
   const target = userRatings.get(Number(userId));
   const moviesById = new Map(MOVIES.map(m => [m.id, m]));
+  const ratedTitles = new Set();
+  if (target) {
+    for (const [mid] of target.entries()) {
+      const mm = moviesById.get(mid);
+      if (mm) ratedTitles.add(mm.title.toLowerCase().trim());
+    }
+  }
 
   if (!target) {
     const avg = new Map();
@@ -144,6 +153,7 @@ function recommendCollaborative(userId, topN = 5) {
     }
   }
 
+  const seenTitles = new Set();
   const ranked = [...scores.entries()]
     .filter(([movieId]) => (weights.get(movieId) || 0) > 0)
     .map(([movieId, total]) => ({
@@ -151,7 +161,8 @@ function recommendCollaborative(userId, topN = 5) {
       score: scoreTenFromRating(total / weights.get(movieId)),
       reason: 'Similar users liked this'
     }))
-    .filter(x => x.id)
+    .filter(x => x.id && !ratedTitles.has((x.title||'').toLowerCase().trim()))
+    .filter(x => { const k=(x.title||'').toLowerCase().trim(); if(seenTitles.has(k)) return false; seenTitles.add(k); return true; })
     .sort((a,b) => b.score - a.score || a.title.localeCompare(b.title))
     .slice(0, topN);
 
@@ -180,7 +191,14 @@ async function loadFromSupabase() {
 
 function renderCards(list, elId) {
   const el = document.getElementById(elId);
-  el.innerHTML = list.map(item => {
+  const seen = new Set();
+  const unique = list.filter(item => {
+    const k = (item.title || '').toLowerCase().trim();
+    if (!k || seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+  el.innerHTML = unique.map(item => {
     const poster = item.poster_url || '';
     const initials = (item.title.match(/\b\w/g) || []).join('').slice(0, 2).toUpperCase();
     const hue = (item.id * 37) % 360;
