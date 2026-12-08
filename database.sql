@@ -14,21 +14,21 @@ CREATE TABLE IF NOT EXISTS ratings (
 );
 
 INSERT INTO movies (title, genres, poster_url) VALUES
-('The Matrix','Action|Sci-Fi','https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg'),
-('John Wick','Action|Thriller','https://image.tmdb.org/t/p/w500/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg'),
-('Inception','Action|Sci-Fi|Thriller','https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg'),
-('The Notebook','Romance|Drama','https://image.tmdb.org/t/p/w500/rNzQyW4f8B8cQeg7Dgj3n6eT5k9.jpg'),
-('Pride and Prejudice','Romance|Drama','https://image.tmdb.org/t/p/w500/sGjIvtVvTlWnia2zfJfHz81pZ9Q.jpg'),
-('Interstellar','Sci-Fi|Drama','https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg'),
-('The Dark Knight','Action|Crime|Drama','https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg'),
-('Toy Story','Animation|Family|Comedy','https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg'),
-('Finding Nemo','Animation|Family|Adventure','https://image.tmdb.org/t/p/w500/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg'),
-('The Hangover','Comedy','https://image.tmdb.org/t/p/w500/uluhlXubGu1VxU63X9VHCLWDAYP.jpg'),
-('Avengers','Action|Sci-Fi|Adventure','https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg'),
-('Titanic','Romance|Drama','https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg'),
-('Shutter Island','Thriller|Drama|Mystery','https://image.tmdb.org/t/p/w500/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg'),
-('The Godfather','Crime|Drama','https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg'),
-('Inside Out','Animation|Family|Comedy','https://image.tmdb.org/t/p/w500/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg');
+('The Matrix','Action|Sci-Fi','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/the-matrix.jpg'),
+('John Wick','Action|Thriller','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/john-wick.jpg'),
+('Inception','Action|Sci-Fi|Thriller','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/inception.jpg'),
+('The Notebook','Romance|Drama','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/the-notebook.jpg'),
+('Pride and Prejudice','Romance|Drama','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/pride-and-prejudice.jpg'),
+('Interstellar','Sci-Fi|Drama','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/interstellar.jpg'),
+('The Dark Knight','Action|Crime|Drama','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/the-dark-knight.jpg'),
+('Toy Story','Animation|Family|Comedy','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/toy-story.jpg'),
+('Finding Nemo','Animation|Family|Adventure','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/finding-nemo.jpg'),
+('The Hangover','Comedy','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/the-hangover.jpg'),
+('Avengers','Action|Sci-Fi|Adventure','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/avengers.jpg'),
+('Titanic','Romance|Drama','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/titanic.jpg'),
+('Shutter Island','Thriller|Drama|Mystery','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/shutter-island.jpg'),
+('The Godfather','Crime|Drama','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/the-godfather.jpg'),
+('Inside Out','Animation|Family|Comedy','https://vistula-team-project-73500.github.io/ml-recommendation-presentation/images/inside-out.jpg');
 
 INSERT INTO ratings (user_id, movie_id, rating) VALUES
 (1,1,5),(1,2,4),(1,3,5),(1,7,4),(1,11,5),

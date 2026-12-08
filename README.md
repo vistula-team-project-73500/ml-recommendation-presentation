@@ -9,11 +9,11 @@ List all team members' student IDs and GitHub usernames, and describe each indiv
 Git history should reflect individual contributions (commits by each team member).
 
 ## Links
-- GitHub repository: https://github.com/USERNAME/REPOSITORY
+- GitHub repository: https://github.com/vistula-team-project-73500/ml-recommendation-presentation
 - YouTube recording: https://www.youtube.com/watch?v=VIDEO_ID
 - PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF (optional): [presentation.pdf](presentation.pdf)
-- Hosted demo (if applicable): https://USERNAME.github.io/REPOSITORY/
+- Hosted demo (if applicable): https://vistula-team-project-73500.github.io/ml-recommendation-presentation/
 
 ## Learning objectives
 After watching the presentation and reviewing this project, a viewer should understand:
@@ -43,6 +43,10 @@ After watching the presentation and reviewing this project, a viewer should unde
 - Python demo (`src/recommender.py`, `src/app.py`, `src/demo.py`) for local runnable demonstration and code walkthrough.
 - Sample dataset (`data/movies.csv`, `data/ratings.csv`).
 
+**Poster images (required for full demo):**
+Download 15 movie poster images and place them in `images/` with these exact filenames:
+`the-matrix.jpg`, `john-wick.jpg`, `inception.jpg`, `the-notebook.jpg`, `pride-and-prejudice.jpg`, `interstellar.jpg`, `the-dark-knight.jpg`, `toy-story.jpg`, `finding-nemo.jpg`, `the-hangover.jpg`, `avengers.jpg`, `titanic.jpg`, `shutter-island.jpg`, `the-godfather.jpg`, `inside-out.jpg`
+
 **Design decisions:**
 - Content-based filtering uses movie genre vectors and cosine similarity.
 - Collaborative filtering uses user rating similarity and weighted predicted scores.
@@ -53,7 +57,7 @@ After watching the presentation and reviewing this project, a viewer should unde
 **Limitations:**
 - Small demo dataset.
 - Simple similarity models (not production-grade matrix factorization/embeddings).
-- Poster images are loaded from public TMDB image URLs (requires internet for images).
+- Poster images are hosted on GitHub Pages in the `images/` folder (download 15 poster images and place them there).
 
 ## Prerequisites and setup (if applicable)
 ### Static site (recommended for hosted demo)
