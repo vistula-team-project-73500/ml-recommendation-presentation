@@ -8,7 +8,7 @@ List all team members' student IDs and GitHub usernames, and describe each indiv
 
 ## Links
 - GitHub repository:[ https://github.com/vistula-team-project-73500/ml-recommendation-presentation](https://github.com/vistula-team-project-73500/ml_recommendation_systems)
-- YouTube recording: https://www.youtube.com/watch?v=VIDEO_ID
+- YouTube recording: [https://www.youtube.com/watch?v=VIDEO_ID](https://www.youtube.com/watch?v=jlj_-Od8qNI)
 - PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF: [presentation.pdf](presentation.pdf)
 - Hosted demo (if applicable): [https://vistula-team-project-73500.github.io/ml_recommendation_systems/](https://vistula-team-project-73500.github.io/ml_recommendation_systems/)
