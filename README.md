@@ -23,49 +23,31 @@ After watching the presentation and reviewing this project, a viewer should unde
 - how to run, test, and explain a simple recommendation demo.
 
 ## Contents and timestamps
-
-| Time | Topic |
-|------|-------|
-| 0:00 | Machine Learning and Recommendation Systems |
-| 2:22 | Agenda |
-| 4:45 | Learning Objectives |
-| 7:07 | Why Recommendation Systems Matter |
-| 9:29 | What Is Machine Learning? |
-| 13:03 | Traditional Programming vs Machine Learning |
-| 16:36 | Machine-Learning Pipeline |
-| 20:10 | Data and Features |
-| 23:43 | Train/Test Split |
-| 27:17 | Types of Machine Learning |
-| 30:50 | Common Algorithms |
-| 34:24 | Evaluation and Overfitting |
-| 37:57 | What Is a Recommendation System? |
-| 40:55 | Types of Recommendation Systems |
-| 43:53 | Content-Based Filtering |
-| 47:26 | Cosine Similarity |
-| 51:00 | Content-Based Example |
-| 53:58 | Collaborative Filtering |
-| 57:31 | Collaborative Filtering Example |
-| 1:00:29 | Challenges |
-| 1:03:27 | Hybrid Systems and Metrics |
-| 1:06:25 | Dataset Used |
-| 1:09:23 | Example Calculation: Interstellar |
-| 1:12:21 | Cold Start and Fallback Behaviour |
-| 1:15:19 | Demo Overview |
-| 1:17:41 | Demo: Content-Based Filtering |
-| 1:23:37 | Demo: Collaborative Filtering |
-| 1:29:32 | Demo: Edge Cases |
-| 1:33:06 | Project Structure |
-| 1:36:39 | Architecture |
-| 1:41:24 | Data Loading Code |
-| 1:44:58 | Content-Based Code |
-| 1:48:31 | Collaborative Code |
-| 1:50:53 | GitHub Pages and Deployment |
-| 1:53:16 | Supabase Integration |
-| 1:56:49 | Testing |
-| 2:00:23 | Limitations |
-| 2:02:45 | Future Improvements |
-| 2:05:07 | Summary |
-| 2:08:41 | References and Questions |
+- 00:00:00 Introduction
+- 00:00:50 Dataset overview and project scope
+- 00:02:07 Presentation roadmap
+- 00:03:56 Learning objectives
+- 00:05:51 Why recommendation systems matter and information overload
+- 00:12:50 Machine learning pipeline stages
+- 00:15:15 Features and genre representation
+- 00:17:42 Train/test split concepts
+- 00:25:44 Ranking metrics (Precision, Recall)
+- 00:38:19 Content-based filtering and cosine similarity
+- 00:40:27 Collaborative filtering
+- 00:46:37 Sparsity and cold start problem
+- 00:48:02 Hybrid recommendation systems
+- 00:49:15 Dataset and practical examples
+- 01:14:19 Web demo fallback behavior and poster handling
+- 01:15:41 API overview and hosted vs. local implementations
+- 01:16:40 Repository structure and frontend initialization
+- 01:29:51 Content-based recommendation code walkthrough
+- 01:48:58 Supabase integration and fallback
+- 01:49:51 Security, RLS, and anon key
+- 01:54:49 Unit tests (5 tests)
+- 01:56:25 Offline and online evaluation discussion
+- 01:58:00 Limitations
+- 02:08:15 Conclusion and key takeaways
+- 02:08:54 References and project links
 
 ## Application overview (if applicable)
 **Purpose:** Demonstrate movie recommendations using machine learning/recommendation concepts.
