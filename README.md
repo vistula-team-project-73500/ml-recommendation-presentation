@@ -23,14 +23,49 @@ After watching the presentation and reviewing this project, a viewer should unde
 - how to run, test, and explain a simple recommendation demo.
 
 ## Contents and timestamps
-- 00:00 Introduction
-- 00:08 Machine learning basics
-- 00:33 Recommendation systems theory
-- 01:03 Practical example and dataset
-- 01:13 Working demo (web app)
-- 01:28 Code walkthrough
-- 01:43 Architecture and testing
-- 01:55 Limitations, conclusion, Q&A
+
+| Time | Topic |
+|------|-------|
+| 0:00 | Machine Learning and Recommendation Systems |
+| 2:22 | Agenda |
+| 4:45 | Learning Objectives |
+| 7:07 | Why Recommendation Systems Matter |
+| 9:29 | What Is Machine Learning? |
+| 13:03 | Traditional Programming vs Machine Learning |
+| 16:36 | Machine-Learning Pipeline |
+| 20:10 | Data and Features |
+| 23:43 | Train/Test Split |
+| 27:17 | Types of Machine Learning |
+| 30:50 | Common Algorithms |
+| 34:24 | Evaluation and Overfitting |
+| 37:57 | What Is a Recommendation System? |
+| 40:55 | Types of Recommendation Systems |
+| 43:53 | Content-Based Filtering |
+| 47:26 | Cosine Similarity |
+| 51:00 | Content-Based Example |
+| 53:58 | Collaborative Filtering |
+| 57:31 | Collaborative Filtering Example |
+| 1:00:29 | Challenges |
+| 1:03:27 | Hybrid Systems and Metrics |
+| 1:06:25 | Dataset Used |
+| 1:09:23 | Example Calculation: Interstellar |
+| 1:12:21 | Cold Start and Fallback Behaviour |
+| 1:15:19 | Demo Overview |
+| 1:17:41 | Demo: Content-Based Filtering |
+| 1:23:37 | Demo: Collaborative Filtering |
+| 1:29:32 | Demo: Edge Cases |
+| 1:33:06 | Project Structure |
+| 1:36:39 | Architecture |
+| 1:41:24 | Data Loading Code |
+| 1:44:58 | Content-Based Code |
+| 1:48:31 | Collaborative Code |
+| 1:50:53 | GitHub Pages and Deployment |
+| 1:53:16 | Supabase Integration |
+| 1:56:49 | Testing |
+| 2:00:23 | Limitations |
+| 2:02:45 | Future Improvements |
+| 2:05:07 | Summary |
+| 2:08:41 | References and Questions |
 
 ## Application overview (if applicable)
 **Purpose:** Demonstrate movie recommendations using machine learning/recommendation concepts.
