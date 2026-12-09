@@ -3,10 +3,8 @@
 ## Authors and contributions
 
 List all team members' student IDs and GitHub usernames, and describe each individual's contribution.
-- Student 73500 (GitHub: ADD_GITHUB_USERNAME_73500): ML basics/theory section, recommendation demo implementation, code walkthrough, tests, documentation.
-- Student 72786 (GitHub: ADD_GITHUB_USERNAME_72786): recommendation systems theory section, architecture/testing explanation, presentation/demo support, documentation review.
-
-Git history should reflect individual contributions (commits by each team member).
+- Student 73500 (GitHub: vistula-team-project-73500): ML basics/theory section, recommendation demo implementation, code walkthrough, tests, documentation.
+- Student 72786 (GitHub: 72786-Rudzenia): recommendation systems theory section, architecture/testing explanation, presentation/demo support, documentation review.
 
 ## Links
 - GitHub repository: https://github.com/vistula-team-project-73500/ml-recommendation-presentation
