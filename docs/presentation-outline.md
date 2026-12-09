@@ -434,7 +434,26 @@ Take these screenshots after the site is deployed and working (GitHub Pages). Sa
 **Speaker notes (what to say):**
 “Supabase stores our data in two tables. The frontend reads data through the REST API. For the demo, we enabled read access for the public anon key. The app also works without Supabase because it has fallback data, which makes it safer to present.”
 
-**Screenshot to use:** `supabase-movies.png`, `supabase-ratings.png`
+### Database Schema (Mermaid diagram)
+
+```mermaid
+erDiagram
+    MOVIES ||--|{ RATINGS : "has"
+    MOVIES {
+        int id PK
+        text title
+        text genres
+        text poster_url
+    }
+    RATINGS {
+        int id PK
+        int user_id
+        int movie_id FK
+        decimal rating
+    }
+```
+
+**Screenshot to use:** `supabase-schema.png`
 
 ### Slide 36 — Testing (3 min)
 **On slide:**
