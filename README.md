@@ -7,7 +7,7 @@ List all team members' student IDs and GitHub usernames, and describe each indiv
 - Student 72786 (GitHub: 72786-Rudzenia): recommendation systems theory section, architecture/testing explanation, presentation/demo support, documentation review.
 
 ## Links
-- GitHub repository: https://github.com/vistula-team-project-73500/ml-recommendation-presentation
+- GitHub repository:[ https://github.com/vistula-team-project-73500/ml-recommendation-presentation](https://github.com/vistula-team-project-73500/ml_recommendation_systems)
 - YouTube recording: https://www.youtube.com/watch?v=VIDEO_ID
 - PowerPoint: [presentation.pptx](presentation.pptx)
 - PDF (optional): [presentation.pdf](presentation.pdf)
